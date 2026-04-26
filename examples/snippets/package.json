@@ -18,7 +18,7 @@
     "forge-std": "github:foundry-rs/forge-std#v1.9.6",
     "solady": "^0.1.14",
     "never": "^1.1.0",
-    "viem": "^2.0.0"
+    "viem": "^2.48.4"
   },
   "devDependencies": {
     "dotenv-cli": "^8.0.0",
